@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung – Heimly</title>
+  <style>
+    :root {
+      --primary: #2C5F2E;
+      --secondary: #4A8B4C;
+      --accent: #C96A3B;
+      --bg: #F5F0E8;
+      --card: #FFFFFF;
+      --text: #1A1A18;
+      --muted: #8A8578;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--primary);
+      padding: 32px 24px 28px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px rgba(44,95,46,0.2);
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    header .logo-mark {
+      width: 32px;
+      height: 32px;
+      background: white;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    header .logo-text {
+      color: white;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      padding: 60px 24px 48px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero .subtitle {
+      color: rgba(255,255,255,0.75);
+      font-size: 16px;
+    }
+
+    .hero .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-top: 12px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .toc {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 48px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+      border-left: 4px solid var(--primary);
+    }
+
+    .toc h2 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      list-style: none;
+      counter-reset: toc;
+    }
+
+    .toc ol li {
+      counter-increment: toc;
+      padding: 4px 0;
+    }
+
+    .toc ol li::before {
+      content: counter(toc) ". ";
+      color: var(--primary);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .toc a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .toc a:hover { color: var(--primary); }
+
+    section {
+      margin-bottom: 52px;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid rgba(44,95,46,0.15);
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    h2 .num {
+      font-size: 13px;
+      background: var(--primary);
+      color: white;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 24px 0 10px;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .info-box {
+      background: rgba(44,95,46,0.08);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .contact-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 24px 28px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .contact-card strong {
+      display: block;
+      font-size: 17px;
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 2;
+    }
+
+    a { color: var(--primary); }
+
+    .service-block {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 8px rgba(0,0,0,0.05);
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .service-block h3 { margin-top: 0; }
+
+    .service-block .privacy-link {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 10px;
+      display: block;
+    }
+
+    .rights-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .right-item {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 14px 18px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+    }
+
+    .right-item .icon {
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .right-item strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .right-item span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #1A1F1A;
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+    }
+
+    footer strong { color: rgba(255,255,255,0.8); }
+
+    @media (max-width: 600px) {
+      main { padding: 32px 16px 60px; }
+      .toc { padding: 20px; }
+      .contact-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-mark">🏡</div>
+    <span class="logo-text">Heimly</span>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Datenschutzerklärung</h1>
+  <p class="subtitle">Heimly – Dein Zuhause, organisiert.</p>
+  <span class="badge">Version 1.0 · Beta · Stand: Mai 2025</span>
+</div>
+
+<main>
+
+  <nav class="toc">
+    <h2>Inhalt</h2>
+    <ol>
+      <li><a href="#verantwortlicher">Verantwortlicher</a></li>
+      <li><a href="#daten">Welche Daten wir verarbeiten</a></li>
+      <li><a href="#zweck">Zweck der Datenverarbeitung</a></li>
+      <li><a href="#rechtsgrundlage">Rechtsgrundlage</a></li>
+      <li><a href="#dienste">Eingesetzte Dienste & Drittanbieter</a></li>
+      <li><a href="#sicherheit">Datenspeicherung & Sicherheit</a></li>
+      <li><a href="#speicherdauer">Speicherdauer</a></li>
+      <li><a href="#rechte">Deine Rechte</a></li>
+      <li><a href="#kinder">Kinder</a></li>
+      <li><a href="#aenderungen">Änderungen dieser Datenschutzerklärung</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section id="verantwortlicher">
+    <h2><span class="num">1</span> Verantwortlicher</h2>
+    <p>Verantwortlich für die Verarbeitung deiner personenbezogenen Daten im Sinne der DSGVO ist:</p>
+    <div class="contact-card">
+      <strong>Florian Wimmer</strong>
+      <p>
+        In der Schacht 8<br>
+        84359 Simbach am Inn<br>
+        Deutschland<br><br>
+        E-Mail: <a href="mailto:info@heimly.app">info@heimly.app</a><br>
+        Website: <a href="https://heimly.app" target="_blank">heimly.app</a>
+      </p>
+    </div>
+    <div class="info-box">
+      Diese Datenschutzerklärung gilt für die App Heimly (iOS & Android) in ihrer aktuellen Beta-Version und wird vor der öffentlichen Veröffentlichung aktualisiert.
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="daten">
+    <h2><span class="num">2</span> Welche Daten wir verarbeiten</h2>
+
+    <h3>2.1 Registrierung & Profil</h3>
+    <ul>
+      <li>E-Mail-Adresse (Pflichtfeld für die Registrierung)</li>
+      <li>Anzeigename / Name (frei wählbar)</li>
+      <li>Passwort (verschlüsselt gespeichert, kein Klartext)</li>
+      <li>Profilbild (optional, von dir hochgeladen)</li>
+      <li>Gerätespezifisches Push-Token (für Benachrichtigungen)</li>
+    </ul>
+
+    <h3>2.2 Haushaltsdaten</h3>
+    <p>Im Rahmen der App-Nutzung speicherst du freiwillig:</p>
+    <ul>
+      <li>Aufgaben, Erinnerungen und Listen</li>
+      <li>Haustier-Profile (Name, Geburtstag, Bild, Notizen)</li>
+      <li>Bewohner-Profile inkl. Kinder (Name, Schulzeiten)</li>
+      <li>Haushaltskontakte (Name, Telefon, Kategorie)</li>
+      <li>Einkaufslisteneinträge</li>
+      <li>Punkte, Badges und Gamification-Daten</li>
+    </ul>
+
+    <h3>2.3 Technische Daten</h3>
+    <ul>
+      <li>Gerätetyp und Betriebssystemversion (über Firebase)</li>
+      <li>Zeitpunkte von App-Starts und Interaktionen (anonymisiert)</li>
+      <li>Fehlerprotokolle (über Firebase Crashlytics, sofern aktiviert)</li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section id="zweck">
+    <h2><span class="num">3</span> Zweck der Datenverarbeitung</h2>
+    <p>Wir verarbeiten deine Daten ausschließlich für folgende Zwecke:</p>
+    <ul>
+      <li>Bereitstellung und Betrieb der App-Funktionen</li>
+      <li>Synchronisierung von Haushaltsdaten zwischen Geräten</li>
+      <li>Versand von Push-Benachrichtigungen zu Aufgaben und Erinnerungen</li>
+      <li>Versand von Bestätigungs- und Verifizierungsemails</li>
+      <li>KI-generierte Benachrichtigungstexte (Premium-Funktion, siehe Abschnitt 5.3)</li>
+      <li>Verbesserung und Weiterentwicklung der App</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section id="rechtsgrundlage">
+    <h2><span class="num">4</span> Rechtsgrundlage</h2>
+    <p>Die Verarbeitung deiner Daten erfolgt auf Basis folgender Rechtsgrundlagen gemäß Art. 6 DSGVO:</p>
+
+    <div class="service-block">
+      <h3>Art. 6 Abs. 1 lit. b DSGVO – Vertragserfüllung</h3>
+      <p>Die Daten sind notwendig, um dir die App-Funktionen bereitzustellen.</p>
+    </div>
+    <div class="service-block">
+      <h3>Art. 6 Abs. 1 lit. a DSGVO – Einwilligung</h3>
+      <p>Für optionale Funktionen wie Push-Benachrichtigungen und die KI-Textgenerierung.</p>
+    </div>
+    <div class="service-block">
+      <h3>Art. 6 Abs. 1 lit. f DSGVO – Berechtigtes Interesse</h3>
+      <p>Für die Sicherheit und den stabilen Betrieb der App.</p>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="dienste">
+    <h2><span class="num">5</span> Eingesetzte Dienste & Drittanbieter</h2>
+
+    <div class="service-block">
+      <h3>🔥 Firebase (Google LLC)</h3>
+      <p>Heimly nutzt Firebase für:</p>
+      <ul>
+        <li><strong>Firebase Authentication</strong> – Verwaltung von Nutzerkonten</li>
+        <li><strong>Cloud Firestore</strong> – Datenspeicherung und Echtzeit-Synchronisierung</li>
+        <li><strong>Firebase Storage</strong> – Speicherung von Profilbildern und Tierfotos</li>
+      </ul>
+      <p>Unsere Firebase-Instanz ist auf <strong>europäischen Servern</strong> (Region: europe-west) gehostet. Google LLC ist unter dem EU-US Data Privacy Framework zertifiziert.</p>
+      <a class="privacy-link" href="https://policies.google.com/privacy" target="_blank">Datenschutzerklärung Google/Firebase →</a>
+    </div>
+
+    <div class="service-block">
+      <h3>🔔 Expo Notifications</h3>
+      <p>Für Push-Benachrichtigungen nutzen wir Expo Notifications (Expo Inc., USA). Dabei wird ein gerätespezifisches Push-Token erzeugt und in unserer Datenbank gespeichert. Benachrichtigungen können jederzeit in den App-Einstellungen deaktiviert werden.</p>
+      <a class="privacy-link" href="https://expo.dev/privacy" target="_blank">Datenschutzerklärung Expo →</a>
+    </div>
+
+    <div class="service-block">
+      <h3>🤖 Anthropic Claude API (KI-Benachrichtigungen)</h3>
+      <p>Premium-Nutzer erhalten KI-generierte Benachrichtigungstexte. Dafür wird der <strong>Aufgabentitel</strong> an die API von Anthropic (USA) übermittelt. Es werden keine personenbezogenen Daten wie Name oder E-Mail übertragen.</p>
+      <p>Diese Funktion ist ausschließlich für Premium-Nutzer verfügbar und kann in den Einstellungen deaktiviert werden.</p>
+      <a class="privacy-link" href="https://www.anthropic.com/privacy" target="_blank">Datenschutzerklärung Anthropic →</a>
+    </div>
+
+    <div class="service-block">
+      <h3>🛒 Open Food Facts API</h3>
+      <p>Für Produktvorschläge in der Einkaufsliste nutzen wir die Open Food Facts API (gemeinnützige Organisation, Frankreich). Suchanfragen werden anonym übertragen – keine personenbezogenen Daten.</p>
+      <a class="privacy-link" href="https://world.openfoodfacts.org/terms-of-use" target="_blank">Nutzungsbedingungen Open Food Facts →</a>
+    </div>
+
+    <div class="service-block">
+      <h3>🌤️ Open-Meteo (Wetter-API)</h3>
+      <p>Die Wetteranzeige auf dem Home-Screen nutzt <strong>Open-Meteo</strong> – eine kostenlose Open-Source-Wetter-API ohne Nutzerregistrierung oder API-Key. Beim ersten App-Start wird einmalig dein Standort via <em>expo-location</em> abgefragt (grobe Position).</p>
+      <p>Es wird ausschließlich die geografische Position (Breitengrad, Längengrad) für die Wetteranfrage genutzt – der Standort wird nicht auf unseren Servern gespeichert und nicht an Dritte weitergegeben. Open-Meteo speichert keine personenbezogenen Daten. Die Anfrage wird lokal für 30 Minuten zwischengespeichert.</p>
+      <a class="privacy-link" href="https://open-meteo.com/en/terms" target="_blank">Nutzungsbedingungen Open-Meteo →</a>
+    </div>
+
+    <div class="service-block">
+      <h3>📧 E-Mail (Microsoft 365 / SMTP)</h3>
+      <p>Für den Versand von Verifizierungs- und Bestätigungsemails nutzen wir Microsoft 365 SMTP über die Adresse info@heimly.app. Dabei wird deine E-Mail-Adresse verarbeitet.</p>
+      <a class="privacy-link" href="https://privacy.microsoft.com" target="_blank">Datenschutzerklärung Microsoft →</a>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="sicherheit">
+    <h2><span class="num">6</span> Datenspeicherung & Sicherheit</h2>
+    <ul>
+      <li>Alle Daten werden verschlüsselt übertragen (TLS/HTTPS)</li>
+      <li>Passwörter werden ausschließlich als bcrypt-Hash gespeichert – kein Klartext</li>
+      <li>Profilbilder werden in Firebase Storage mit Zugriffsschutz gespeichert</li>
+      <li>Firestore Security Rules stellen sicher, dass Nutzer nur auf ihre eigenen Haushaltsdaten zugreifen können</li>
+      <li>Firebase ist auf europäischen Servern (europe-west) gehostet</li>
+    </ul>
+    <div class="info-box">
+      Da sich Heimly aktuell in einer geschlossenen Beta befindet, werden keine Daten für Werbezwecke genutzt und keine Analysetools wie Google Analytics eingesetzt.
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section id="speicherdauer">
+    <h2><span class="num">7</span> Speicherdauer</h2>
+    <p>Deine Daten werden so lange gespeichert, wie du die App aktiv nutzt. Nach Löschung deines Kontos werden alle personenbezogenen Daten innerhalb von <strong>30 Tagen gelöscht</strong>. Ausnahme: Daten, deren Aufbewahrung gesetzlich vorgeschrieben ist.</p>
+    <p>Du kannst dein Konto jederzeit in den App-Einstellungen unter <strong>Einstellungen → Konto löschen</strong> entfernen.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="rechte">
+    <h2><span class="num">8</span> Deine Rechte</h2>
+    <p>Als betroffene Person hast du folgende Rechte gemäß DSGVO:</p>
+
+    <div class="rights-grid">
+      <div class="right-item">
+        <span class="icon">📋</span>
+        <div><strong>Auskunftsrecht (Art. 15)</strong><span>Erfahre, welche Daten über dich verarbeitet werden.</span></div>
+      </div>
+      <div class="right-item">
+        <span class="icon">✏️</span>
+        <div><strong>Berichtigungsrecht (Art. 16)</strong><span>Lass unrichtige Daten korrigieren.</span></div>
+      </div>
+      <div class="right-item">
+        <span class="icon">🗑️</span>
+        <div><strong>Löschungsrecht (Art. 17)</strong><span>Verlange die Löschung deiner Daten.</span></div>
+      </div>
+      <div class="right-item">
+        <span class="icon">⏸️</span>
+        <div><strong>Einschränkung der Verarbeitung (Art. 18)</strong><span>Schränke die Nutzung deiner Daten ein.</span></div>
+      </div>
+      <div class="right-item">
+        <span class="icon">📤</span>
+        <div><strong>Datenübertragbarkeit (Art. 20)</strong><span>Erhalte deine Daten in einem übertragbaren Format.</span></div>
+      </div>
+      <div class="right-item">
+        <span class="icon">🚫</span>
+        <div><strong>Widerspruchsrecht (Art. 21)</strong><span>Widerspreche der Verarbeitung deiner Daten.</span></div>
+      </div>
+      <div class="right-item">
+        <span class="icon">↩️</span>
+        <div><strong>Widerruf einer Einwilligung (Art. 7 Abs. 3)</strong><span>Widerrufe jederzeit ohne Angabe von Gründen.</span></div>
+      </div>
+    </div>
+
+    <p style="margin-top: 20px;">Zur Ausübung deiner Rechte wende dich an: <a href="mailto:info@heimly.app">info@heimly.app</a></p>
+    <p>Du hast außerdem das Recht, Beschwerde bei der zuständigen Datenschutzbehörde einzulegen. In Bayern: <a href="https://www.lda.bayern.de" target="_blank">Bayerischer Landesbeauftragter für den Datenschutz (lda.bayern.de)</a>.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="kinder">
+    <h2><span class="num">9</span> Kinder</h2>
+    <p>Heimly ist nicht für Kinder unter 16 Jahren konzipiert. Kinder-Profile (Bewohner-Funktion) werden ausschließlich von einem erziehungsberechtigten Elternteil oder Vormund angelegt und verwaltet. Kinder haben keinen eigenen App-Zugang.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="aenderungen">
+    <h2><span class="num">10</span> Änderungen dieser Datenschutzerklärung</h2>
+    <p>Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf zu aktualisieren – etwa wenn neue Funktionen eingeführt werden oder sich rechtliche Anforderungen ändern. Bei wesentlichen Änderungen informieren wir dich über die App oder per E-Mail. Das Datum der letzten Aktualisierung ist stets oben angegeben.</p>
+  </section>
+
+  <!-- 11 -->
+  <section id="kontakt">
+    <h2><span class="num">11</span> Kontakt</h2>
+    <p>Bei Fragen zum Datenschutz erreichst du uns unter:</p>
+    <div class="contact-card">
+      <strong>Heimly Datenschutz</strong>
+      <p>
+        E-Mail: <a href="mailto:info@heimly.app">info@heimly.app</a><br>
+        Website: <a href="https://heimly.app" target="_blank">heimly.app</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>Heimly</strong> &nbsp;·&nbsp; Datenschutzerklärung &nbsp;·&nbsp; Version 1.0 Beta &nbsp;·&nbsp; Mai 2025</p>
+  <p style="margin-top: 8px;">© 2025 Florian Wimmer &nbsp;·&nbsp; <a href="mailto:info@heimly.app" style="color: rgba(255,255,255,0.5);">info@heimly.app</a></p>
+</footer>
+
+</body>
+</html>
